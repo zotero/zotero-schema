@@ -1,5 +1,5 @@
 {
-	"version": 47,
+	"version": 48,
 	"itemTypes": [
 		{
 			"itemType": "annotation",
@@ -12312,7 +12312,7 @@
 				"reportType": "Rapporttyp",
 				"repository": "Repositorium",
 				"repositoryLocation": "Repositoriets plats",
-				"rights": "Rättigheter",
+				"rights": "Licens",
 				"runningTime": "Speltid",
 				"scale": "Skala",
 				"section": "Avsnitt",
@@ -12354,14 +12354,14 @@
 				"creator": "Upphovsperson",
 				"director": "Regissör",
 				"editor": "Redaktör",
-				"executiveProducer": "Exekutiv producent",
+				"executiveProducer": "Verkställande producent",
 				"guest": "Gäst",
 				"host": "Programledare",
 				"interviewee": "Intervju med",
 				"interviewer": "Intervjuare",
 				"inventor": "Uppfinnare",
 				"narrator": "Berättare",
-				"organizer": "Organisatör",
+				"organizer": "Arrangör",
 				"originalCreator": "Ursprunglig upphovsperson",
 				"performer": "Artist",
 				"podcaster": "Poddsändare",
